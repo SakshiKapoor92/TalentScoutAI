@@ -1,0 +1,78 @@
+skill,category
+Python,Programming
+Java,Programming
+C++,Programming
+C#,Programming
+JavaScript,Programming
+TypeScript,Programming
+Go,Programming
+Scala,Programming
+
+HTML,Frontend
+CSS,Frontend
+React,Frontend
+Angular,Frontend
+Vue.js,Frontend
+
+FastAPI,Backend
+Flask,Backend
+Django,Backend
+Spring Boot,Backend
+Node.js,Backend
+Express.js,Backend
+
+SQL,Database
+MySQL,Database
+PostgreSQL,Database
+MongoDB,Database
+Oracle,Database
+Snowflake,Database
+Redis,Database
+
+Power BI,Analytics
+Tableau,Analytics
+Excel,Analytics
+Power Query,Analytics
+Requirement Gathering,Business
+Business Analysis,Business
+Jira,Business
+Agile,Business
+Scrum,Business
+
+AWS,Cloud
+Azure,Cloud
+GCP,Cloud
+
+Docker,DevOps
+Kubernetes,DevOps
+Git,DevOps
+GitHub,DevOps
+Jenkins,DevOps
+Terraform,DevOps
+CI/CD,DevOps
+
+Spark,Data Engineering
+Hadoop,Data Engineering
+Airflow,Data Engineering
+Kafka,Data Engineering
+Hive,Data Engineering
+Databricks,Data Engineering
+ETL,Data Engineering
+
+TensorFlow,AI
+PyTorch,AI
+Machine Learning,AI
+Deep Learning,AI
+NLP,AI
+LLM,AI
+LangChain,AI
+RAG,AI
+OpenAI,AI
+Gemini,AI
+
+Leadership,Soft Skill
+Communication,Soft Skill
+
+Recruitment,HR
+HR,HR
+Sales,Business
